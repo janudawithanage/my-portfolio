@@ -26,6 +26,12 @@ export interface RecognitionContent {
 }
 
 // ─── Projects ─────────────────────────────────────────────────────────────────
+/** An extra labelled link shown alongside the source-code and live links on a project card. */
+export interface ProjectLink {
+  label: string;
+  url: string;
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -33,6 +39,8 @@ export interface Project {
   tech: string[];
   githubUrl?: string;
   liveUrl?: string;
+  /** Extra links (demo video, APK, simulator…) rendered in the same row as the other links. */
+  links?: ProjectLink[];
   image?: string;
   featured: boolean;
   status: "completed" | "in-progress" | "planned" | "design-only";

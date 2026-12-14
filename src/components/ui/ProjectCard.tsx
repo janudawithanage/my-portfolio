@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Activity, ArrowRight, ArrowUpRight, Braces, Building2, Clapperboard, Cpu, Database, Dices, FileCheck2, Film, Flag, Gavel, Globe, Heart, House, KeyRound, Map, Network, Package, Route, Scale, ShoppingBag, ShoppingCart, Smartphone, Sticker, Terminal, Thermometer, Truck, Users, Wifi } from "lucide-react";
+import { Activity, ArrowRight, ArrowUpRight, Braces, Building2, Clapperboard, Cpu, Database, Dices, FileCheck2, Film, Flag, Gavel, Globe, Heart, House, KeyRound, Landmark, Map, Network, Package, Route, Scale, ShoppingBag, ShoppingCart, Smartphone, Sticker, Terminal, Thermometer, Truck, Users, Wallet, Wifi } from "lucide-react";
 import { Badge } from "@/components/ui/Badge";
 import { GithubIcon } from "@/components/ui/icons";
 import { hasContent } from "@/lib/has-content";
@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import type { Project } from "@/types";
 
 const visuals = {
+  "microfinance-lending-platform": { label: "Lending operations", icons: [Users, Landmark, Wallet], caption: "Next.js / Prisma / PostgreSQL" },
   "distributed-joke-system": { label: "Distributed systems", icons: [Globe, Network, Database], caption: "Node.js / RabbitMQ / MySQL" },
   "smart-home-monitoring-control": { label: "Connected living", icons: [Smartphone, House, Wifi], caption: "React Native / Supabase / IoT" },
   "janudawithanage--smart-home-monitoring-control": { label: "Connected living", icons: [Smartphone, House, Wifi], caption: "React Native / Supabase / IoT" },
@@ -35,6 +36,7 @@ export function ProjectCard({ project, index, showVisual = true, className }: { 
   const status = statuses[project.status] ?? statuses.completed;
   const number = String(index + 1).padStart(2, "0");
   const live = project.liveUrl?.startsWith("http") ? project.liveUrl : undefined;
+  const extraLinks = (project.links ?? []).filter(link => link.url.startsWith("http"));
   return (
     <article className={cn("card project-card h-full", className)} data-tilt="">
       {showVisual && (project.image ? (
@@ -68,10 +70,11 @@ export function ProjectCard({ project, index, showVisual = true, className }: { 
             {project.tech.map(t => <li key={t}><span className="chip chip-plain">{t}</span></li>)}
           </ul>
         )}
-        {(project.githubUrl || live) && (
+        {(project.githubUrl || live || extraLinks.length > 0) && (
           <div className="project-links">
             {project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="text-link"><GithubIcon size={15} />Source code<span className="sr-only"> for {project.title}</span><ArrowUpRight size={14} aria-hidden="true" /></a>}
             {live && <a href={live} target="_blank" rel="noopener noreferrer" className="text-link !text-accent">Go live<span className="sr-only"> — {project.title}</span><ArrowUpRight size={15} aria-hidden="true" /></a>}
+            {extraLinks.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer" className="text-link">{link.label}<span className="sr-only"> — {project.title}</span><ArrowUpRight size={14} aria-hidden="true" /></a>)}
           </div>
         )}
       </div>

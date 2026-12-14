@@ -57,7 +57,7 @@
     "role": "Software engineer. Full-stack builder.",
     "bio": "I build thoughtful web applications and cloud-backed services. Bringing together code, systems, and a growing focus on security.",
     "seoDescription": "Full-stack developer building web applications, cloud-backed services, workflow automations and the operational dashboards teams rely on day to day.",
-    "availability": "Open to full-time roles from Jun 2027",
+    "availability": "Open to part-time roles now · full-time from Jun 2027",
     "location": "Colombo, Sri Lanka",
     "image": "/images/photo1.webp",
     "imageAlt": "Januda Withanage",
@@ -102,7 +102,7 @@
     "lead": "I'm Januda, a Computer Science student at the University of Colombo School of Computing.",
     "paragraphs": [
       "I'm currently on a one-year industrial placement at MillenniumIT ESP, building workflow automations and operational dashboards for a 24/7 Network Operations Center.",
-      "My studies inform my work across frontend, backend, and cloud. Recent projects include a Node.js microservices system with RabbitMQ and Kong, a TypeScript sports betting platform, and an ESP32 monitoring dashboard.",
+      "My studies inform my work across frontend, backend, and cloud. Recent projects include a microfinance lending platform for a client, a Node.js microservices system with RabbitMQ and Kong, and an ESP32 monitoring dashboard.",
       "Alongside development, I study web application security, work through CTF challenges, and explore system design and open-source tools. I also work with Azure and container-based deployment workflows."
     ],
     "image": "/images/photo2.webp",
@@ -134,7 +134,7 @@
         "location": "Colombo, Sri Lanka",
         "description": "Computer Science studies at UCSC, covering algorithms, networks, operating systems, distributed systems, software engineering, and databases.",
         "highlights": [],
-        "gpa": "3.1",
+        "gpa": "3.2",
         "gpaScale": "4.0",
         "logo": "/images/education/ucsc.jpg"
       },
@@ -307,7 +307,7 @@
   },
   "experience": {
     "title": "Learning through real problems.",
-    "description": "Hands-on project experience across distributed systems, web applications, and connected devices.",
+    "description": "Industry experience building tools for real users.",
     "entries": [
       {
         "id": "millenniumit-esp-noc",
@@ -354,10 +354,10 @@
       },
       {
         "id": "ucsc-freshers-hockey-2024",
-        "title": "Freshers' Hockey (Men's) — 1st Runner-Up",
+        "title": "Freshers' Championship (Men's Hockey) — 1st Runner-Up",
         "organisation": "University of Colombo · Team UCSC",
         "date": "2024",
-        "description": "Captained Team UCSC's men's hockey team to a 1st runner-up finish in the University of Colombo freshers' tournament in my first year, and received the award at the university's sports awards ceremony.",
+        "description": "Captained Team UCSC to 1st runner-up at the University of Colombo Freshers' Championship, and to runner-up at the Inter-Faculty Hockey Tournament.",
         "image": "/images/content/ucsc-freshers-hockey-runner-up.jpg"
       }
     ],
@@ -367,7 +367,7 @@
         "id": "rotaract-ucsc-finance",
         "title": "Finance Team Member",
         "organisation": "Rotaract Club of UCSC",
-        "date": "Jun 2026",
+        "date": "2025",
         "description": "Supported event budgeting and financial management."
       },
       {

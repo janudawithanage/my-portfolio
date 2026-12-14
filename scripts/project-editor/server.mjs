@@ -36,6 +36,7 @@ const projectSchema = z.object({
   title: text(160), description: text(5000),
   tech: z.array(text(80)).max(40),
   githubUrl: httpUrl.optional(), liveUrl: httpUrl.optional(),
+  links: z.array(z.object({ label: text(80), url: httpUrl }).strict()).max(8).optional(),
   image: z.string().max(240).optional(), featured: z.literal(true),
   status: z.enum(["completed", "in-progress", "planned", "design-only"]),
   year: z.string().regex(/^\d{4}$/, "Enter a four-digit year."),
