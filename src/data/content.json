@@ -56,7 +56,8 @@
     "lastName": "Withanage",
     "role": "Software engineer. Full-stack builder.",
     "bio": "I build thoughtful web applications and cloud-backed services. Bringing together code, systems, and a growing focus on security.",
-    "availability": "Open to opportunities & collaboration",
+    "seoDescription": "Full-stack developer building web applications, cloud-backed services, workflow automations and the operational dashboards teams rely on day to day.",
+    "availability": "Open to full-time roles from Jun 2027",
     "location": "Colombo, Sri Lanka",
     "image": "/images/photo1.webp",
     "imageAlt": "Januda Withanage",
@@ -100,6 +101,7 @@
     "description": "I enjoy connecting the dots between a good interface, a dependable backend, and the systems behind it.",
     "lead": "I'm Januda, a Computer Science student at the University of Colombo School of Computing.",
     "paragraphs": [
+      "I'm currently on a one-year industrial placement at MillenniumIT ESP, building workflow automations and operational dashboards for a 24/7 Network Operations Center.",
       "My studies inform my work across frontend, backend, and cloud. Recent projects include a Node.js microservices system with RabbitMQ and Kong, a TypeScript sports betting platform, and an ESP32 monitoring dashboard.",
       "Alongside development, I study web application security, work through CTF challenges, and explore system design and open-source tools. I also work with Azure and container-based deployment workflows."
     ],
@@ -184,6 +186,10 @@
           {
             "name": "Figma / UI Design",
             "level": 65
+          },
+          {
+            "name": "Dashboard design",
+            "level": 75
           }
         ]
       },
@@ -216,6 +222,10 @@
           {
             "name": "MongoDB",
             "level": 72
+          },
+          {
+            "name": "APIs & webhooks",
+            "level": 82
           }
         ]
       },
@@ -248,6 +258,10 @@
           {
             "name": "Networking Fundamentals",
             "level": 72
+          },
+          {
+            "name": "Workflow automation",
+            "level": 80
           }
         ]
       },
@@ -296,92 +310,28 @@
     "description": "Hands-on project experience across distributed systems, web applications, and connected devices.",
     "entries": [
       {
-        "id": "distributed-joke-system",
-        "company": "Personal Project",
-        "role": "Cloud & Backend Developer",
-        "startDate": "Mar 2026",
-        "endDate": "Apr 2026",
-        "location": "Colombo, Sri Lanka",
-        "type": "personal",
-        "description": "Designed a microservices-based joke submission and moderation system to explore message-driven workflows, API routing, and container deployment.",
+        "id": "millenniumit-esp-noc",
+        "company": "MillenniumIT ESP · NOC AI Team",
+        "role": "Corporate Project Associate (Industrial Placement)",
+        "startDate": "Jun 2026",
+        "endDate": "Present",
+        "location": "Colombo, Sri Lanka (hybrid)",
+        "type": "placement",
+        "description": "Building internal tools for a 24/7 Network Operations Center: workflow automations and the operational dashboards engineers use every day.",
         "highlights": [
-          "Designed multi-service architecture with Node.js microservices and RabbitMQ message queuing",
-          "Configured Kong API Gateway for routing, rate limiting, and authentication",
-          "Containerised all services with Docker; Azure-ready deployment workflows",
-          "Built a moderation pipeline and MySQL persistence layer"
+          "Automate repetitive manual steps such as alert review, issue routing and record updates",
+          "Integrate internal systems through APIs and webhooks, with error handling and notifications",
+          "Design dashboards that show resolution time, MTTR and cost at a glance so engineers spot problems early",
+          "Work directly with NOC engineers to understand their processes before building"
         ],
         "tech": [
-          "Node.js",
-          "RabbitMQ",
-          "MySQL",
-          "Kong",
-          "Docker",
-          "Azure",
-          "JavaScript"
-        ]
-      },
-      {
-        "id": "betting-system",
-        "company": "Personal Project",
-        "role": "Full-Stack Developer",
-        "startDate": "Mar 2026",
-        "endDate": "Apr 2026",
-        "location": "Colombo, Sri Lanka",
-        "type": "personal",
-        "description": "Built a full-stack sportsbook in TypeScript with event, market, odds, bet, and account flows.",
-        "highlights": [
-          "Built end-to-end in TypeScript with a focus on type safety and clean architecture",
-          "Implemented complex domain logic for odds calculation and bet management",
-          "Designed a data model for events, markets, and user accounts"
+          "Workflow automation",
+          "APIs & webhooks",
+          "Dashboards",
+          "Monitoring",
+          "Operations"
         ],
-        "tech": [
-          "TypeScript",
-          "Node.js",
-          "React"
-        ]
-      },
-      {
-        "id": "esp32-sensovault",
-        "company": "Personal Project",
-        "role": "IoT & Web Developer",
-        "startDate": "Mar 2026",
-        "endDate": "Mar 2026",
-        "location": "Colombo, Sri Lanka",
-        "type": "personal",
-        "description": "Built an IoT monitoring prototype that sends ESP32 sensor readings over MQTT to a web dashboard.",
-        "highlights": [
-          "Programmed ESP32 to read temperature, humidity, and light sensors",
-          "Streamed sensor data in real-time over MQTT to a web dashboard",
-          "Built a live dashboard displaying real-time charts and alerts"
-        ],
-        "tech": [
-          "ESP32",
-          "MQTT",
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "C++"
-        ]
-      },
-      {
-        "id": "movie-app",
-        "company": "Personal Project",
-        "role": "Frontend Developer",
-        "startDate": "Feb 2026",
-        "endDate": "Mar 2026",
-        "location": "Colombo, Sri Lanka",
-        "type": "personal",
-        "description": "Built a responsive movie browser with a public REST API, asynchronous data fetching, search, and filtering.",
-        "highlights": [
-          "Integrated with a public movie API for live search and browsing",
-          "Built a responsive UI with dynamic rendering and filtering"
-        ],
-        "tech": [
-          "JavaScript",
-          "HTML",
-          "CSS",
-          "REST API"
-        ]
+        "logo": "/images/experience/millenniumit-esp.png"
       }
     ]
   },

@@ -20,7 +20,9 @@ const syne = Syne({
   weight: ["400", "500", "600", "700", "800"],
 });
 
-const siteDescription = content.hero.bio;
+// Search engines and social cards get a description of their own, so the hero keeps its
+// shorter introduction. Falls back to the hero bio when none is set.
+const siteDescription = content.hero.seoDescription || content.hero.bio;
 // Social images need an absolute origin, so they are only advertised once the site URL is known.
 const socialImage = { url: "/images/og.jpg", width: 1200, height: 630, alt: fullName + " — " + content.hero.role };
 

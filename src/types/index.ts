@@ -115,10 +115,11 @@ export interface Experience {
   startDate: string;
   endDate: string | "Present";
   location: string;
-  type: "full-time" | "part-time" | "internship" | "contract" | "freelance" | "university" | "personal";
+  type: "full-time" | "part-time" | "internship" | "contract" | "freelance" | "university" | "personal" | "placement";
   description: string;
   highlights: string[];
   tech: string[];
+  logo?: string;
   /** Set in the editor to keep this entry in `content.json` but off the portfolio. */
   hidden?: boolean;
 }
