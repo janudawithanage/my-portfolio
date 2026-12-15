@@ -18,6 +18,24 @@
     "year": "2026"
   },
   {
+    "id": "swiftlogistics",
+    "title": "SwiftLogistics",
+    "description": "SCS2314 Middleware Architecture course project, team of 4. A microservices logistics platform covering the delivery lifecycle from order to driver confirmation, with admin, client and driver roles behind a FastAPI gateway and services talking over REST, RabbitMQ, SOAP/XML and raw TCP sockets.",
+    "tech": [
+      "FastAPI",
+      "Python",
+      "React",
+      "Vite",
+      "RabbitMQ",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "githubUrl": "https://github.com/senirudevidu/SwiftLogistics",
+    "featured": true,
+    "status": "completed",
+    "year": "2026"
+  },
+  {
     "id": "distributed-joke-system",
     "title": "Distributed Joke System",
     "description": "Node.js microservices route joke submissions through RabbitMQ to an Auth0-protected moderation UI, served from MySQL behind a Kong gateway. Self-directed practice project built against a university distributed-systems assignment brief.",

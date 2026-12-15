@@ -8,6 +8,7 @@ import type { Project } from "@/types";
 
 const visuals = {
   "microfinance-lending-platform": { label: "Lending operations", icons: [Users, Landmark, Wallet], caption: "Next.js / Prisma / PostgreSQL" },
+  swiftlogistics: { label: "Middleware integration", icons: [Truck, Network, Database], caption: "FastAPI / RabbitMQ / PostgreSQL" },
   "distributed-joke-system": { label: "Distributed systems", icons: [Globe, Network, Database], caption: "Node.js / RabbitMQ / MySQL" },
   "smart-home-monitoring-control": { label: "Connected living", icons: [Smartphone, House, Wifi], caption: "React Native / Supabase / IoT" },
   "janudawithanage--smart-home-monitoring-control": { label: "Connected living", icons: [Smartphone, House, Wifi], caption: "React Native / Supabase / IoT" },
