@@ -82,6 +82,7 @@
       "Docker"
     ],
     "githubUrl": "https://github.com/senirudevidu/SwiftLogistics",
+    "image": "/images/projects/swiftlogistics.webp",
     "featured": true,
     "status": "completed",
     "year": "2026"
@@ -184,7 +185,8 @@
       "JavaScript"
     ],
     "githubUrl": "https://github.com/janudawithanage/lawyers-management-system",
-    "liveUrl": "https://lawyers-management-system-sand.vercel.app/",
+    "liveUrl": "https://lawyers-management-system-alpha.vercel.app/",
+    "image": "/images/projects/lawyers-management-system.webp",
     "featured": true,
     "status": "in-progress",
     "year": "2026"
