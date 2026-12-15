@@ -18,6 +18,57 @@
     "year": "2026"
   },
   {
+    "id": "becute-dreams-luxe",
+    "title": "Becute Dreams Luxe",
+    "description": "Client project. A full-stack sticker boutique on Supabase Postgres: storefront browsing, cart and checkout, plus a role-protected admin dashboard for catalogue and orders.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "Cloudinary"
+    ],
+    "githubUrl": "https://github.com/janudawithanage/becute-dreams-luxe",
+    "liveUrl": "https://becute-dreams-luxe.vercel.app",
+    "image": "/images/projects/becute-dreams-luxe.webp",
+    "featured": true,
+    "status": "completed",
+    "year": "2026"
+  },
+  {
+    "id": "janudawithanage--smart-home-monitoring-control",
+    "title": "Smart Home Monitoring & Control",
+    "description": "SCS3311 course project, team of 3. I built the React Native app: floor plans with grid-based device mapping, device controls, scheduling, navigation, mock camera and usage reports, plus integration testing.",
+    "tech": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "githubUrl": "https://github.com/janudawithanage/smart-home-monitoring-control",
+    "links": [
+      {
+        "label": "Demo video",
+        "url": "https://www.youtube.com/watch?v=_-a34O4Q9hs"
+      },
+      {
+        "label": "APK",
+        "url": "https://drive.google.com/file/d/1y_0yCptKLpesVG1IxHRp9LoRMqSElEB-/view?usp=sharing"
+      },
+      {
+        "label": "Hardware simulator",
+        "url": "https://smart-home-simulator-latest.onrender.com/"
+      }
+    ],
+    "image": "/images/projects/smart-home-monitoring-control.webp",
+    "featured": true,
+    "status": "completed",
+    "year": "2026"
+  },
+  {
     "id": "swiftlogistics",
     "title": "SwiftLogistics",
     "description": "SCS2314 Middleware Architecture course project, team of 4. A microservices logistics platform covering the delivery lifecycle from order to driver confirmation, with admin, client and driver roles behind a FastAPI gateway and services talking over REST, RabbitMQ, SOAP/XML and raw TCP sockets.",
@@ -72,52 +123,34 @@
     "year": "2026"
   },
   {
-    "id": "becute-dreams-luxe",
-    "title": "Becute Dreams Luxe",
-    "description": "Client project. A full-stack sticker boutique on Supabase Postgres: storefront browsing, cart and checkout, plus a role-protected admin dashboard for catalogue and orders.",
+    "id": "janudawithanage--esp32-sensovault",
+    "title": "SensorVault",
+    "description": "ESP32 monitor publishing DHT11 and LDR readings over MQTT to a live dashboard, with automatic lighting, a heat alarm and AC relay control.",
     "tech": [
-      "React",
-      "TypeScript",
-      "Supabase",
-      "PostgreSQL",
-      "Tailwind CSS",
-      "Cloudinary"
+      "ESP32",
+      "C++",
+      "Arduino",
+      "MQTT",
+      "HiveMQ Cloud",
+      "Chart.js"
     ],
-    "githubUrl": "https://github.com/janudawithanage/becute-dreams-luxe",
-    "liveUrl": "https://becute-dreams-luxe.vercel.app",
-    "image": "/images/projects/becute-dreams-luxe.webp",
+    "githubUrl": "https://github.com/janudawithanage/esp32-sensovault",
     "featured": true,
     "status": "completed",
     "year": "2026"
   },
   {
-    "id": "janudawithanage--smart-home-monitoring-control",
-    "title": "Smart Home Monitoring & Control",
-    "description": "SCS3311 course project, team of 3. I built the React Native app: floor plans with grid-based device mapping, device controls, scheduling, navigation, mock camera and usage reports, plus integration testing.",
+    "id": "janudawithanage--compiler-construction",
+    "title": "Mini C Interpreter",
+    "description": "A recursive-descent parser and interpreter in C for a minimal language: int declarations, print() statements, arithmetic precedence and line-numbered errors.",
     "tech": [
-      "React Native",
-      "Expo",
-      "TypeScript",
-      "Supabase",
-      "PostgreSQL",
-      "Docker"
+      "C",
+      "Lexical analysis",
+      "Recursive descent",
+      "Interpreters",
+      "GCC"
     ],
-    "githubUrl": "https://github.com/janudawithanage/smart-home-monitoring-control",
-    "links": [
-      {
-        "label": "Demo video",
-        "url": "https://www.youtube.com/watch?v=_-a34O4Q9hs"
-      },
-      {
-        "label": "APK",
-        "url": "https://drive.google.com/file/d/1y_0yCptKLpesVG1IxHRp9LoRMqSElEB-/view?usp=sharing"
-      },
-      {
-        "label": "Hardware simulator",
-        "url": "https://smart-home-simulator-latest.onrender.com/"
-      }
-    ],
-    "image": "/images/projects/smart-home-monitoring-control.webp",
+    "githubUrl": "https://github.com/janudawithanage/compiler-construction",
     "featured": true,
     "status": "completed",
     "year": "2026"
@@ -139,23 +172,6 @@
     "year": "2026"
   },
   {
-    "id": "janudawithanage--esp32-sensovault",
-    "title": "SensorVault",
-    "description": "ESP32 monitor publishing DHT11 and LDR readings over MQTT to a live dashboard, with automatic lighting, a heat alarm and AC relay control.",
-    "tech": [
-      "ESP32",
-      "C++",
-      "Arduino",
-      "MQTT",
-      "HiveMQ Cloud",
-      "Chart.js"
-    ],
-    "githubUrl": "https://github.com/janudawithanage/esp32-sensovault",
-    "featured": true,
-    "status": "completed",
-    "year": "2026"
-  },
-  {
     "id": "janudawithanage--lawyers-management-system",
     "title": "Lawyers Management System",
     "description": "A legal practice front end on React 19 and Vite, with client, lawyer and admin workspaces for lawyer search, appointments, case tracking and verification.",
@@ -171,22 +187,6 @@
     "liveUrl": "https://lawyers-management-system-sand.vercel.app/",
     "featured": true,
     "status": "in-progress",
-    "year": "2026"
-  },
-  {
-    "id": "janudawithanage--compiler-construction",
-    "title": "Mini C Interpreter",
-    "description": "A recursive-descent parser and interpreter in C for a minimal language: int declarations, print() statements, arithmetic precedence and line-numbered errors.",
-    "tech": [
-      "C",
-      "Lexical analysis",
-      "Recursive descent",
-      "Interpreters",
-      "GCC"
-    ],
-    "githubUrl": "https://github.com/janudawithanage/compiler-construction",
-    "featured": true,
-    "status": "completed",
     "year": "2026"
   },
   {
