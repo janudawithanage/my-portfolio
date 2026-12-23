@@ -190,6 +190,10 @@
           {
             "name": "Dashboard design",
             "level": 75
+          },
+          {
+            "name": "React Native / Expo",
+            "level": 75
           }
         ]
       },
@@ -208,10 +212,6 @@
             "level": 80
           },
           {
-            "name": "Java",
-            "level": 75
-          },
-          {
             "name": "REST APIs",
             "level": 85
           },
@@ -226,6 +226,14 @@
           {
             "name": "APIs & webhooks",
             "level": 82
+          },
+          {
+            "name": "RabbitMQ",
+            "level": 75
+          },
+          {
+            "name": "Supabase",
+            "level": 78
           }
         ]
       },
@@ -262,6 +270,10 @@
           {
             "name": "Workflow automation",
             "level": 80
+          },
+          {
+            "name": "Terraform",
+            "level": 62
           }
         ]
       },
@@ -374,7 +386,7 @@
         "id": "reidxtreme-4-finance",
         "title": "Finance Team Member",
         "organisation": "ReidXtreme 4.0 · Hackathon",
-        "date": "2024",
+        "date": "2025",
         "description": "Supported financial coordination for the hackathon."
       }
     ]

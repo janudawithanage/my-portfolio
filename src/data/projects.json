@@ -185,7 +185,12 @@
       "JavaScript"
     ],
     "githubUrl": "https://github.com/janudawithanage/lawyers-management-system",
-    "liveUrl": "https://lawyers-management-system-alpha.vercel.app/",
+    "links": [
+      {
+        "label": "Live demo (mock data)",
+        "url": "https://lawyers-management-system-alpha.vercel.app/"
+      }
+    ],
     "image": "/images/projects/lawyers-management-system.webp",
     "featured": true,
     "status": "in-progress",
